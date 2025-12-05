@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Particle Flow",
+  "description": "A real-time interactive 3D particle system controlled by hand gestures using MediaPipe. Manipulate particle shapes like Hearts, Flowers, and Saturn with your hand tension.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
